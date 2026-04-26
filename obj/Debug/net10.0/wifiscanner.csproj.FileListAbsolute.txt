@@ -1,0 +1,14 @@
+/Users/abdurrahmanfarrasalfatih/wifiscanner/bin/Debug/net10.0/wifiscanner
+/Users/abdurrahmanfarrasalfatih/wifiscanner/bin/Debug/net10.0/wifiscanner.deps.json
+/Users/abdurrahmanfarrasalfatih/wifiscanner/bin/Debug/net10.0/wifiscanner.runtimeconfig.json
+/Users/abdurrahmanfarrasalfatih/wifiscanner/bin/Debug/net10.0/wifiscanner.dll
+/Users/abdurrahmanfarrasalfatih/wifiscanner/bin/Debug/net10.0/wifiscanner.pdb
+/Users/abdurrahmanfarrasalfatih/wifiscanner/obj/Debug/net10.0/wifiscanner.GeneratedMSBuildEditorConfig.editorconfig
+/Users/abdurrahmanfarrasalfatih/wifiscanner/obj/Debug/net10.0/wifiscanner.AssemblyInfoInputs.cache
+/Users/abdurrahmanfarrasalfatih/wifiscanner/obj/Debug/net10.0/wifiscanner.AssemblyInfo.cs
+/Users/abdurrahmanfarrasalfatih/wifiscanner/obj/Debug/net10.0/wifiscanner.csproj.CoreCompileInputs.cache
+/Users/abdurrahmanfarrasalfatih/wifiscanner/obj/Debug/net10.0/wifiscanner.dll
+/Users/abdurrahmanfarrasalfatih/wifiscanner/obj/Debug/net10.0/refint/wifiscanner.dll
+/Users/abdurrahmanfarrasalfatih/wifiscanner/obj/Debug/net10.0/wifiscanner.pdb
+/Users/abdurrahmanfarrasalfatih/wifiscanner/obj/Debug/net10.0/wifiscanner.genruntimeconfig.cache
+/Users/abdurrahmanfarrasalfatih/wifiscanner/obj/Debug/net10.0/ref/wifiscanner.dll
